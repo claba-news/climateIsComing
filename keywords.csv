@@ -15,7 +15,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Klimaextreme Klimawandel',de,Klimaextreme,#0000ff,#0000ff,2,0.2101041742076703
 'Klimawandel Adaption',de,Klimawandel,#ff0000,#ff0000,1,0.2093075099466215
 'Klimawandel Mitigation',de,Klimawandel,#ff0000,#ff0000,1,0.2084552516548826
-'Anthropogener Klimawandel',de,Klimawandel,#ff0000,#ff0000,1,0.2063749807795507
 'Landwirtschaft Klimawandel',de,Landwirtschaft,#00ff00,#00ff00,2,0.1996686132135773
 'Energiewende Klimawandel',de,Energiewende,#ff88ff,#ff88ff,1,0.1898437218694051
 'Wärmewende',de,Waermewende,#ffff00,#ffff00,1,0.1844543541316996
@@ -23,6 +22,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Klimawandel Aerosole',de,Klimawandel,#ff0000,#ff0000,1,0.1782816749393018
 'Klimawandel Anpassungsmassnahmen',de,Klimawandel,#ff0000,#ff0000,1,0.1778109051509153
 'Klimawandel Sonnenaktivität',de,Klimawandel,#ff0000,#ff0000,1,0.1773369789066502
+'Anthropogener Klimawandel',de,Klimawandel,#ff0000,#ff0000,1,0.1754187336626181
 'Wasserversorgung Klimawandel',de,Wasserversorgung,#ffffff,#ffffff,1,0.1590498219321835
 'Tipping Points Klimawandel',de,Tipping_Points,#ffff88,#ffff88,1,0.1567942751654532
 'Gesundheit Klimawandel',de,Gesundheit,#ff8888,#ff8888,1,0.1470982810459422
